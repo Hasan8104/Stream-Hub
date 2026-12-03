@@ -1,0 +1,6 @@
+{
+  "name": "StreamHub",
+  "description": "Modern video streaming platform and creator studio for uploading, managing, and watching high-definition videos and shorts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
